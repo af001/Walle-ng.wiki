@@ -1,1 +1,1 @@
-All documentation and a complete write-up on walle-ng can be found [here](https://af001.github.io/Walle-ng-Documentation/).
+All documentation and a complete write-up can be found by visiting the [documentation page](https://af001.github.io/Walle-ng-Documentation/).
